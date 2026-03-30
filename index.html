@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Vindi! 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Floating Balloons -->
+    <div class="balloons-container" id="balloons"></div>
+
+    <!-- Main Screen -->
+    <div class="main-screen" id="mainScreen">
+        <div class="gift-wrapper">
+            <div class="gift-glow"></div>
+            <div class="gift-box" id="giftBox">
+                <div class="bow-left"></div>
+                <div class="bow-right"></div>
+                <div class="bow-center"></div>
+                <div class="ribbon-h"></div>
+                <div class="ribbon-v"></div>
+                <div class="gift-lid"></div>
+                <div class="gift-body">
+                    <div class="sparkles-inside">
+                        <span>✨</span><span>⭐</span><span>✨</span>
+                    </div>
+                </div>
+            </div>
+            <div class="click-prompt">
+                <span class="arrow">↓</span>
+                <p>Ketuk untuk membuka!</p>
+                <span class="arrow">↓</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration Screen -->
+    <div class="celebration-screen" id="celebrationScreen">
+
+        <!-- Stars burst -->
+        <div class="stars-burst" id="starsBurst"></div>
+
+        <div class="content-wrapper">
+            <!-- Header -->
+            <div class="header-section">
+                <div class="crown">👑</div>
+                <h1 class="main-title">Happy Birthday!</h1>
+                <div class="name-wrapper">
+                    <span class="name-text">Vindi</span>
+                    <div class="name-underline"></div>
+                </div>
+            </div>
+
+            <!-- Cake Section -->
+            <div class="cake-section">
+                <div class="cake-container">
+                    <div class="candles-row">
+                        <div class="candle c1"><div class="flame"><div class="inner-flame"></div></div></div>
+                        <div class="candle c2"><div class="flame"><div class="inner-flame"></div></div></div>
+                        <div class="candle c3"><div class="flame"><div class="inner-flame"></div></div></div>
+                        <div class="candle c4"><div class="flame"><div class="inner-flame"></div></div></div>
+                        <div class="candle c5"><div class="flame"><div class="inner-flame"></div></div></div>
+                    </div>
+                    <div class="cake-top">
+                        <div class="cream-top"></div>
+                    </div>
+                    <div class="cake-middle">
+                        <div class="cream-middle"></div>
+                        <div class="decoration-dots">
+                            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="cake-bottom">
+                        <div class="cream-bottom"></div>
+                        <div class="cherry">🍒</div>
+                    </div>
+                    <div class="cake-plate"></div>
+                </div>
+            </div>
+
+            <!-- Message Section -->
+            <div class="message-section">
+                <div class="message-card">
+                    <div class="card-border">
+                        <div class="card-inner">
+                            <p class="wish-text">
+                                🌟 Semoga hari spesialmu penuh dengan kebahagiaan, tawa, dan semua hal indah di dunia. 🌸
+                            </p>
+                            <p class="wish-text-2">
+                                Semoga semua impian dan harapanmu terwujud. Selamat ulang tahun, semoga sehat selalu dan terus berbahagia! 🎉❤️
+                            </p>
+                            <div class="emojis-row">🎂🎁🎈🎊🌈🦋💖✨🎉🎶</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fireworks Button -->
+            <button class="fireworks-btn" id="fireworksBtn">
+                <span>🎆</span> Ledakkan Kembang Api! <span>🎆</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Audio notification that everything is loaded -->
+    <div class="music-note-container" id="musicNotes"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
